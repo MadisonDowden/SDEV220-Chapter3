@@ -1,0 +1,202 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "ed80e8e1-b287-44dc-a709-37067f3701aa",
+   "metadata": {},
+   "source": [
+    "# 3.1\n",
+    "\n",
+    "How many seconds are in an hour?\n",
+    "\n",
+    "There are 60 seconds in a minute and 60 minutes in an hour."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "eadd8091-d2ab-481f-8587-e92caf994640",
+   "metadata": {},
+   "source": [
+    "60 * 60"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "8e4f6060-44e8-4484-aeed-923871cc3a9b",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "3600"
+      ]
+     },
+     "execution_count": 2,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "seconds_per_hour = 60 * 60\n",
+    "seconds_per_hour"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "0ef04bcb-e2f0-4d31-8fc0-57da02114294",
+   "metadata": {},
+   "source": [
+    "# 3.3\n",
+    "\n",
+    "Use the seconds_per_hour variable to calculate the number of seconds in a day."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "58d2d96d-92a5-4231-bd48-3ec60306ea37",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "86400"
+      ]
+     },
+     "execution_count": 3,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "seconds_per_hour * 24"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "61f40395-a55c-4dd8-8807-2e3509c379a3",
+   "metadata": {},
+   "source": [
+    "# 3.4\n",
+    "\n",
+    "Save the number of seconds in a day to a variable called seconds_per_day."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "11788078-b1b1-44d5-b038-1d70ca73bc5d",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "86400"
+      ]
+     },
+     "execution_count": 4,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "seconds_per_day = seconds_per_hour * 24\n",
+    "seconds_per_day"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "0cd98b86-b01e-480e-a978-51fb58cee4b7",
+   "metadata": {},
+   "source": [
+    "# 3.5\n",
+    "\n",
+    "Divide seconds_per_day by seconds_per_hour using floating-point (/) division."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "e94569ab-4c36-4794-8274-467ddd7d102a",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "24.0"
+      ]
+     },
+     "execution_count": 5,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "seconds_per_day / seconds_per_hour"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "07d7b384-06d0-4767-8437-40dcb5c6ca0d",
+   "metadata": {},
+   "source": [
+    "# 3.6\n",
+    "\n",
+    "Divide seconds_per_day by seconds_per_hour using integer (//) division.\n",
+    "\n",
+    "This answer agrees with the floating-point result from 3.5 except that it does not include the decimal point."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "5b0cbc49-6434-4178-b090-409ddb2398c9",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "24"
+      ]
+     },
+     "execution_count": 6,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "seconds_per_day // seconds_per_hour"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a856e6dd-37cc-46a4-9ec8-cde4c34d0175",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.9"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
